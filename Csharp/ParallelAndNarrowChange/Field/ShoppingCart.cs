@@ -1,18 +1,18 @@
 ﻿namespace ParallelAndNarrowChange.Field
 {
     public class ShoppingCart{
-        private decimal price;
+        private decimal _price;
 
         public decimal CalculateTotalPrice(){
-            return price;
+            return _price;
         }
 
         public bool HasDiscount(){
-            return price > 100;
+            return _price > 100;
         }
 
         public void Add(int aPrice){
-            this.price = aPrice;
+            _price = aPrice;
         }
 
         public int NumberOfProducts(){
