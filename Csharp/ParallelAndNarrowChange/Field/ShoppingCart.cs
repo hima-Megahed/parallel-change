@@ -1,15 +1,17 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace ParallelAndNarrowChange.Field
 {
     public class ShoppingCart{
         private decimal _price;
-        private IList _products = new List<int>();
+        private readonly List<int> _products = new ();
         
         public decimal CalculateTotalPrice(){
             return _price;
         }
+        public int CalculateProductsTotalPrice() => _products.Sum();
 
         public bool HasDiscount(){
             return _price > 100;
