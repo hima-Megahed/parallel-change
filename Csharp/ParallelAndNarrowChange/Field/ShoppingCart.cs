@@ -23,11 +23,7 @@ namespace ParallelAndNarrowChange.Field
             _price = aPrice;
         }
         public void AddItem(int aPrice) => _products.Add(aPrice);
-
         
-        public int NumberOfProducts(){
-            return 1;
-        }
         public int TotalNumberOfProducts => _products.Count;
     }
 }
