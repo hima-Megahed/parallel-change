@@ -6,7 +6,7 @@ namespace ParallelAndNarrowChange.Field
     public class ShoppingCart{
         private decimal _price;
         private IList _products = new List<int>();
-
+        
         public decimal CalculateTotalPrice(){
             return _price;
         }
@@ -18,9 +18,11 @@ namespace ParallelAndNarrowChange.Field
         public void Add(int aPrice){
             _price = aPrice;
         }
-
+        
         public int NumberOfProducts(){
             return 1;
         }
+        
+        public int TotalNumberOfProducts => _products.Count;
     }
 }
