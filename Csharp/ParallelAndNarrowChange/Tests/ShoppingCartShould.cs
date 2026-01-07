@@ -15,9 +15,9 @@ public class ShoppingCartShould{
 
     [Test]
     public void calculate_the_final_price(){
-        _cart.Add(10);
+        _cart.AddItem(10);
 
-        _cart.CalculateTotalPrice().Should().Be(10);
+        _cart.CalculateProductsTotalPrice().Should().Be(10);
     }
 
     [Test]
