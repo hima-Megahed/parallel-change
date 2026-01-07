@@ -4,7 +4,6 @@ using System.Linq;
 namespace ParallelAndNarrowChange.Field
 {
     public class ShoppingCart{
-        private decimal _price;
         private readonly List<int> _products = [];
         
         public int CalculateProductsTotalPrice() => _products.Sum();
