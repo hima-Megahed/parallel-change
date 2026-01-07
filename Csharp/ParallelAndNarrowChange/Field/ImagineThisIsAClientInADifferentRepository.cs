@@ -6,7 +6,7 @@ namespace ParallelAndNarrowChange.Field{
             var shoppingCart = new ShoppingCart();
             shoppingCart.AddItem(price);
             return String.Format("Total price is {0} euro", 
-                shoppingCart.CalculateTotalPrice());
+                shoppingCart.CalculateProductsTotalPrice());
         }
     }
 }
