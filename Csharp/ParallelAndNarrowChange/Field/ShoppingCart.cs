@@ -11,10 +11,7 @@ namespace ParallelAndNarrowChange.Field
             return _price;
         }
         public int CalculateProductsTotalPrice() => _products.Sum();
-
-        public bool HasDiscount(){
-            return _price > 100;
-        }
+        
         public bool HasDiscount(int productIndex){
             return _products[productIndex] > 100;
         }
