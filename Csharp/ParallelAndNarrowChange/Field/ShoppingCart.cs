@@ -7,9 +7,6 @@ namespace ParallelAndNarrowChange.Field
         private decimal _price;
         private readonly List<int> _products = [];
         
-        public decimal CalculateTotalPrice(){
-            return _price;
-        }
         public int CalculateProductsTotalPrice() => _products.Sum();
         
         public bool HasDiscount(int productIndex){
