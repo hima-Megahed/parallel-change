@@ -36,8 +36,8 @@ public class ShoppingCartShould{
 
     [Test]
     public void does_not_offer_discount_for_cheap_products(){
-        _cart.Add(10);
+        _cart.AddItem(10);
 
-        _cart.HasDiscount().Should().BeFalse();
+        _cart.HasDiscount(0).Should().BeFalse();
     }
 }
