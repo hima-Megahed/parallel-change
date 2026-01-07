@@ -18,10 +18,7 @@ namespace ParallelAndNarrowChange.Field
         public bool HasDiscount(int productIndex){
             return _products[productIndex] > 100;
         }
-
-        public void Add(int aPrice){
-            _price = aPrice;
-        }
+        
         public void AddItem(int aPrice) => _products.Add(aPrice);
         
         public int TotalNumberOfProducts => _products.Count;
