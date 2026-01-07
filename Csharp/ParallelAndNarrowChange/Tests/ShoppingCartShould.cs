@@ -22,9 +22,9 @@ public class ShoppingCartShould{
 
     [Test]
     public void knows_the_number_of_items(){
-        _cart.Add(10);
+        _cart.AddItem(10);
 
-        _cart.NumberOfProducts().Should().Be(1);
+        _cart.TotalNumberOfProducts.Should().Be(1);
     }
 
     [Test]
