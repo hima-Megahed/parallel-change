@@ -18,11 +18,12 @@ namespace ParallelAndNarrowChange.Field
         public void Add(int aPrice){
             _price = aPrice;
         }
+        public void AddItem(int aPrice) => _products.Add(aPrice);
+
         
         public int NumberOfProducts(){
             return 1;
         }
-        
         public int TotalNumberOfProducts => _products.Count;
     }
 }
