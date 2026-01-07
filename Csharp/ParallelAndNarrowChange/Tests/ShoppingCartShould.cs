@@ -31,13 +31,13 @@ public class ShoppingCartShould{
     public void may_offer_discounts_when_there_at_least_one_expensive_product(){
         _cart.AddItem(120);
 
-        _cart.HasDiscount(0).Should().BeTrue();
+        _cart.HasAnyDiscount().Should().BeTrue();
     }
 
     [Test]
     public void does_not_offer_discount_for_cheap_products(){
         _cart.AddItem(10);
 
-        _cart.HasDiscount(0).Should().BeFalse();
+        _cart.HasAnyDiscount().Should().BeFalse();
     }
 }

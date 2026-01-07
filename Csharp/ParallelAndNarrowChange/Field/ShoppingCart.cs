@@ -8,9 +8,7 @@ namespace ParallelAndNarrowChange.Field
         
         public int CalculateProductsTotalPrice() => _products.Sum();
         
-        public bool HasDiscount(int productIndex){
-            return _products[productIndex] > 100;
-        }
+        public bool HasAnyDiscount() => _products.Any(p => p > 100);
         
         public void AddItem(int aPrice) => _products.Add(aPrice);
         
