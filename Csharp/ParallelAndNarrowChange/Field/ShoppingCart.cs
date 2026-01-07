@@ -1,7 +1,11 @@
-﻿namespace ParallelAndNarrowChange.Field
+﻿using System.Collections;
+using System.Collections.Generic;
+
+namespace ParallelAndNarrowChange.Field
 {
     public class ShoppingCart{
         private decimal _price;
+        private IList _products = new List<int>();
 
         public decimal CalculateTotalPrice(){
             return _price;
