@@ -29,9 +29,9 @@ public class ShoppingCartShould{
 
     [Test]
     public void may_offer_discounts_when_there_at_least_one_expensive_product(){
-        _cart.Add(120);
+        _cart.AddItem(120);
 
-        _cart.HasDiscount().Should().BeTrue();
+        _cart.HasDiscount(0).Should().BeTrue();
     }
 
     [Test]
